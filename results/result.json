@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_llara",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "repeated replies equal, above the reference",
+ "metric": "answers that locate the asked object (synthetic scenes)",
+ "value": 0.39,
+ "chance": 0.01,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.116,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 09:20",
+ "notes": "LLaRA 7B, D-inBC + Aux B (Li et al. 2024), localisation task of its auxiliary data; weights variante/llava-1.5-7b-llara-D-inBC-Aux-B-VIMA-80k; 100 scenes, 0 replies without a location; peak VRAM 13.6 GiB; seed 777"
+}
